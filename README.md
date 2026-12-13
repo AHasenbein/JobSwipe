@@ -4,7 +4,11 @@ Swipe-style candidate screening for hiring teams. Upload a batch of resumes, let
 
 Built in a weekend at **NexHacks 2026** (Carnegie Mellon) by Darren Wang, Aron Peng, Alex Hasenbein and Vitaliy Pikalo.
 
-**Live demo:** https://nexhacks.netlify.app
+**Live demo:** https://nexhacks.netlify.app · Team repository: [nexhacks-proj/nexhacks](https://github.com/nexhacks-proj/nexhacks)
+
+## My part
+
+I built the frontend: the Framer Motion swipe interface, candidate cards and detail views, job creation, and the jobs dashboard with search and filtering. I also added MongoDB persistence with a local-storage fallback so the app can run without a database, the error handling around it, and the fixes that got the Netlify deployment running. That came to 32 of the team's 74 commits over the weekend.
 
 ## How it works
 
